@@ -43,5 +43,5 @@
 
 ## Contact
 
-- [LinkedIn](YOUR_LINKEDIN_URL)
-- [Portfolio Website](YOUR_WEBSITE_URL)
+- [LinkedIn](https://www.linkedin.com/in/ngcwing/)
+- [Portfolio Website](https://gcjelly.tokyo/gino-cv)
